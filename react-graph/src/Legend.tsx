@@ -188,7 +188,7 @@ export const Legend = React.memo((props: IProps) => {
         {props.LegendElements.map((element, index) => (element !== undefined && (!(props.HideDisabled ?? false) || (element.props.enabled as boolean ?? true)) ?
           <div
             key={index}
-            data-html2canvas-ignore={!(element.props.enabled as boolean ?? true)}
+            data-html2canvas-ignore={(element.props.enabled as boolean ?? true) ? undefined : true}
           >
             {element}
           </div> : null))}
