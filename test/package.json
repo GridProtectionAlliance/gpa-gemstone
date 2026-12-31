@@ -36,7 +36,7 @@
     "@typescript-eslint/eslint-plugin": "^5.60.0",
     "@typescript-eslint/parser": "^5.60.0",
     "@webpack-cli/serve": "^3.0.1",
-    "chromedriver": "157.0.2",
+    "chromedriver": "159.0.4",
     "copy-webpack-plugin": "^13.0.0",
     "css-loader": "^7.1.2",
     "eslint": "^8.43.0",
